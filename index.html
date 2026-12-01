@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#FFFCF6"><title>宜蘭親子旅行手帳</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Huninn&display=swap');
+:root{--paper:#FFFCF6;--ink:#3E3A39;--pink:#F2A497;--yellow:#F6D27A;--blue:#A8D3E6;--green:#B9DAA5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Huninn","Noto Sans TC",sans-serif}
+header{position:sticky;top:0;background:var(--paper);z-index:5;border-bottom:2px solid var(--ink);padding:9px;display:flex;gap:7px;overflow:auto}
+button{font:inherit;color:inherit;cursor:pointer}.nav button,.day button,.pill{border:2px solid var(--ink);border-radius:24px;background:white;padding:8px 12px;white-space:nowrap}
+main{max-width:720px;margin:auto;padding:12px}.hero,.card{border:3px solid var(--ink);border-radius:24px;padding:16px;margin:12px 0;background:white}
+.hero{text-align:center;background:var(--paper);overflow:hidden}.hero h1{font-size:29px;margin:8px}.hero svg{width:100%;max-width:340px}.tag{display:inline-block;border:2px solid var(--ink);border-radius:30px;padding:4px 10px;margin:3px;font-size:12px}.pink{background:var(--pink)}.yellow{background:var(--yellow)}.blue{background:var(--blue)}.green{background:var(--green)}
+h2{font-size:21px;margin:25px 0 10px}h3{font-size:17px;margin:5px 0}.count{font-size:30px;font-weight:bold;background:var(--yellow);border:2px solid var(--ink);border-radius:15px;padding:5px 17px;display:inline-block}
+.tabs{display:flex;gap:9px}.tabs button{flex:1;border:3px solid var(--ink);border-radius:16px;background:white;padding:10px}.tabs button.active{background:var(--yellow);animation:pop .3s}
+@keyframes pop{50%{transform:scale(1.06)}}.timeline{border-left:3px solid var(--ink);margin:14px 0 0 12px;padding-left:18px}.event{position:relative;border:2px solid var(--ink);border-radius:17px;padding:11px;margin:0 0 14px;background:white}.event:before{content:"";position:absolute;left:-27px;top:16px;width:13px;height:13px;border:3px solid var(--ink);border-radius:50%;background:var(--yellow)}.event p,.note{font-size:13px;line-height:1.6}.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.grid>div{border:2px dashed var(--ink);border-radius:14px;text-align:center;padding:12px}.check{display:flex;gap:9px;border:2px solid var(--ink);border-radius:13px;padding:10px;margin:7px 0;background:white;font-size:14px}.check input{width:19px;height:19px;accent-color:var(--green);flex-shrink:0}.check input:checked+span{text-decoration:line-through;opacity:.55}.progress{height:11px;border:2px solid var(--ink);border-radius:20px;overflow:hidden;background:#eee}.bar{height:100%;background:var(--green);width:0}.motion{display:flex;justify-content:space-between;align-items:center;border:2px solid var(--ink);border-radius:15px;padding:12px;margin-top:20px}.motion button{background:var(--green);border:2px solid var(--ink);border-radius:20px;padding:7px 12px}.float{animation:float 3s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}.reduce *, .reduce *:before{animation:none!important;transition:none!important;scroll-behavior:auto!important}footer{text-align:center;padding:22px;font-size:13px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style></head>
+<body>
+<header class="nav"><button onclick="go('home')">🏠 首頁</button><button onclick="go('schedule')">🗓 行程</button><button onclick="go('todo')">☑ 待辦</button><button onclick="go('hotel')">🏡 住宿</button><button onclick="go('packing')">🎒 行李</button></header>
+<main>
+<section class="hero" id="home"><div>OUR LITTLE FAMILY TRIP · YILAN</div>
+<svg class="float" viewBox="0 0 340 205" role="img" aria-label="宜蘭古厝插畫"><path d="M18 166Q70 137 119 155Q184 125 245 153Q300 133 325 161V190H18Z" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3"/><path d="M74 99L151 47L230 99V168H74Z" fill="#F6D27A" stroke="#3E3A39" stroke-width="4"/><path d="M59 100L151 35L245 100L231 109L151 55L74 110Z" fill="#F2A497" stroke="#3E3A39" stroke-width="4"/><path d="M132 168V119Q151 98 171 119V168" fill="#A8D3E6" stroke="#3E3A39" stroke-width="3"/><circle cx="38" cy="47" r="19" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/><g stroke="#3E3A39" stroke-width="2.5"><circle cx="104" cy="170" r="9" fill="#F2A497"/><path d="M104 180V194"/><circle cx="126" cy="173" r="8" fill="#A8D3E6"/><path d="M126 181V194"/><circle cx="211" cy="174" r="8" fill="#F2A497"/><path d="M211 182V194"/><circle cx="232" cy="173" r="8" fill="#F6D27A"/><path d="M232 181V194"/></g></svg>
+<div><span class="tag pink">2 大人</span><span class="tag blue">4 小孩</span><span class="tag green">親子小旅行</span></div>
+<h1>宜蘭・傳藝小旅行</h1><b>12.17 — 12.18　兩天一夜</b><p>距離出發</p><span class="count" id="count">計算中</span><p class="note">一起收藏冬天的小小回憶 ♡</p></section>
+<section id="transport"><h2>🚗 交通／航班小卡</h2><div class="card"><div class="grid"><div>去程｜12/17<br><b>待填寫</b><small><br>出發地／班次</small></div><div>回程｜12/18<br><b>待填寫</b><small><br>回程時間</small></div></div><p class="note">宜蘭行程先保留交通欄位。自駕請確認停車及兒童安全座椅；搭台鐵請確認羅東站接駁。</p></div></section>
+<section id="schedule"><h2>🗓 每日行程</h2><div class="tabs"><button class="active" id="b1" onclick="day(1)">12/17（四）<br>DAY 1</button><button id="b2" onclick="day(2)">12/18（五）<br>DAY 2</button></div><div id="itinerary"></div><p class="note">時間為建議安排；表演、DIY、館內活動及餐廳營業時間請以當日公告為準。孩子累了可隨時休息。</p></section>
+<section id="todo"><h2>🌷 旅行待辦清單</h2><div class="card"><b>準備進度　<span id="progressText">0 / 8</span></b><div class="progress"><div class="bar" id="bar"></div></div><div id="todos"></div></div></section>
+<section id="hotel"><h2>🏡 住宿資訊</h2><div class="card" style="background:#F9F4E9"><h3>煙波花時間・宜蘭傳藝</h3><span class="tag green">兩天一夜</span><div class="note">📍 宜蘭縣五結鄉五濱路二段 201 號<br>☎ 03-950-6666<br>🕒 一般入住 15:00｜退房 11:00<br>🎨 位於國立傳統藝術中心園區內<br>🧸 可詢問兒童遊戲室及館內活動開放狀況</div><p class="note">請以訂房確認及飯店最新公告為準；個人盥洗用品建議自行準備。</p><a href="https://yilan-arts.lakeshore.com.tw/accommodation-notice/">飯店官方住宿須知 ↗</a></div></section>
+<section id="prep"><h2>🧳 出發前清單</h2><div class="card" id="prepList"></div></section>
+<section id="packing"><h2>🎒 六人行李清單</h2><div class="card"><h3>👨‍👩‍👧‍👦 大人用品</h3><div id="adultList"></div></div><div class="card"><h3>🧒 小朋友用品（4 位）</h3><div id="kidList"></div></div><div class="card"><h3>🧺 共用用品</h3><div id="sharedList"></div></div></section>
+<div class="motion"><span>🌙 減少動態效果<br><small>關閉插圖浮動與切換彈跳</small></span><button onclick="motion()" id="motionBtn">關閉動畫</button></div>
+<footer>✿ 一起慢慢玩，留下好多回憶 ♡<br>A little trip, a lot of memories.</footer>
+</main>
+<script>
+const d1=[['10:30','出發！前往宜蘭','準備孩子的點心、水壺、尿布及車上小玩具。中途視需要休息。','自駕／台鐵','blue'],['12:00','午餐時間','建議在五結或傳藝園區周邊用餐，吃飽再慢慢開始玩。','用餐','pink'],['14:30','抵達煙波花時間','先辦理入住或寄放行李，確認房間準備狀況。','住宿','green'],['15:30','傳藝園區散步','逛古街、看傳統建築、找可愛小店，認識傳統工藝。','★ 必去','pink'],['16:30','園區拍照散步','看看園區景色，依天候及孩子體力調整。','步行','blue'],['17:30','晚餐時間','可考慮園區餐廳或飯店餐飲，建議先確認營業及訂位。','用餐','pink'],['19:00','回房休息','洗澡、整理隔日衣物；若有飯店活動且孩子精神許可再參加。','住宿','green']];
+const d2=[['08:30','飯店早餐','慢慢吃早餐，整理孩子的隨身小包。','用餐','pink'],['09:30','館內活動／遊戲室','依開放時間安排遊戲室或飯店活動，收拾行李。','住宿','green'],['11:00','辦理退房','一般退房時間 11:00，確認行李寄放及停車規定。','住宿','green'],['11:30','傳藝園區第二回合','挑選昨天沒逛到的老街、展示館與工藝店。','★ 必去','pink'],['12:30','午餐與休息','在園區用餐，讓孩子補充體力。','用餐','pink'],['14:00','快樂返家','確認六位旅伴、所有行李及兒童安全座椅。','自駕／台鐵','blue']];
+function day(n){document.getElementById('b1').classList.toggle('active',n===1);document.getElementById('b2').classList.toggle('active',n===2);document.getElementById('itinerary').innerHTML='<div class="timeline">'+(n===1?d1:d2).map(x=>`<article class="event"><span class="tag yellow">${x[0]}</span><span class="tag ${x[4]}">${x[3]}</span><h3>${x[1]}</h3><p>${x[2]}</p></article>`).join('')+'</div>'}
+function go(id){document.getElementById(id).scrollIntoView({behavior:document.body.classList.contains('reduce')?'auto':'smooth'})}
+function checks(id,items){document.getElementById(id).innerHTML=items.map(x=>`<label class="check"><input type="checkbox"><span>${x}</span></label>`).join('')}
+checks('todos',['確認住宿訂房、房型及入住人數','確認 6 人交通方式及車票／停車','確認飯店早餐及晚餐安排','確認傳藝園區當日表演及 DIY','準備孩子的保暖衣物','確認兒童座椅及推車','準備常用藥品與備用尿布','出發前確認天氣預報']);
+checks('prepList',['查詢 12/17、12/18 宜蘭天氣','確認訂房資料與入住憑證','確認孩子的保暖外套及替換衣物','手機、相機及行動電源充電','下載地圖及確認導航','準備孩子喜歡的零食與飲水']);
+checks('adultList',['換洗衣物、外套、睡衣','手機、充電器、行動電源','錢包、證件、訂房資料','牙刷、牙膏、個人盥洗用品']);
+checks('kidList',['每人 2 套換洗衣物＋備用衣物','每人睡衣、襪子、保暖外套','尿布、濕紙巾、衛生紙','奶瓶、水杯、餐具（需要者）','孩子慣用的安撫玩具／小被被','零食、點心、水壺','兒童牙刷、牙膏、洗澡用品','常用藥品、體溫計、OK 繃','推車、兒童安全座椅']);
+checks('sharedList',['大購物袋、髒衣袋','雨傘、雨衣','小毛巾、口罩、乾洗手','備用塑膠袋、保冷袋']);
+document.addEventListener('change',e=>{if(e.target.matches('input[type=checkbox]')){let all=[...document.querySelectorAll('input[type=checkbox]')],done=all.filter(x=>x.checked).length;document.getElementById('progressText').textContent=done+' / '+all.length;document.getElementById('bar').style.width=(done/all.length*100)+'%'}});
+function motion(){document.body.classList.toggle('reduce');let r=document.body.classList.contains('reduce');document.getElementById('motionBtn').textContent=r?'開啟動畫':'關閉動畫'}
+let days=Math.max(0,Math.ceil((new Date('2026-12-17T00:00:00+08:00')-new Date())/86400000));document.getElementById('count').textContent=days+' 天';day(1);
+</script></body></html>
